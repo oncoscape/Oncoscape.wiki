@@ -8,8 +8,7 @@ Oncoscape's design encourages custom deployments focused on any clinical/molecul
 
 The following pages describe how to install and run Oncoscape with the necessary data, analysis, and R dependency packages.  
 
-	1. System Requirements
-	2. Build From Source
-	3. Runtime Configuration
-	4. Deploy Web Application
-
+1. [System Requirements](https://github.com/oncoscape/Oncoscape/wiki/System-Requirements)
+2. [Build From Source](https://github.com/oncoscape/Oncoscape/wiki/Build-From-Source)
+3. [Runtime Configuration](https://github.com/oncoscape/Oncoscape/wiki/Runtime-Configuration)
+4. [Deploy Web Application](https://github.com/oncoscape/Oncoscape/wiki/Deploy-Web-Application)
