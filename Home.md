@@ -1,4 +1,4 @@
-[Oncoscape](http://oncoscape.sttrcancer.org) is developed at the Fred Hutchinson Cancer Research Center under the auspices of the Solid Tumor Translational Research initiative.
+[Oncoscape](http://oncoscape.sttrcancer.org) is developed at the [Fred Hutchinson Cancer Research Center](http://fredhutch.org) under the auspices of the [Solid Tumor Translational Research](http://sttrcancer.org) initiative.
 
 Oncoscape is as an SPA -- a single page web application -- using JavaScript in the browser and R (primarily) on the backend server. It is an R package, though the immediate web-facing http server, currently written in R, will likely change over time to a more traditional architecture.
 
